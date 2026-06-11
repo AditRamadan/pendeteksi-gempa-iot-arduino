@@ -58,7 +58,7 @@ Keunikan dari proyek ini adalah implementasi **Kearifan Lokal**, di mana output 
 ---
 
 ## 📂 Struktur Proyek
-
+```text
 pendeteksi-gempa-iot/
 │
 ├── images/
@@ -71,7 +71,7 @@ pendeteksi-gempa-iot/
 │
 ├── pendeteksi_gempa.ino (File Kode Program Arduino)
 └── README.md
-
+```
 ## 🎓 Informasi Akademik
 
 Publikasi Forum: Seminar Nasional Teknologi Informasi dan Bisnis (SENATIB) 2024[cite: 2]
